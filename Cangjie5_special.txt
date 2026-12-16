@@ -23155,8 +23155,8 @@
 摶	qjii
 㩥	qjim
 撠	qjji
-搟	qjjj
 擀	qjjj
+搟	qjjj
 摲	qjjl
 㨴	qjjn
 扙	qjk
@@ -33151,7 +33151,7 @@
 攨	xqjco
 㩈	xqjcr
 㧲	xqjd
-擀	xqjjj
+搟	xqjjj
 鄻	xqjnl
 㨸	xqjpu
 𣊁	xqka
