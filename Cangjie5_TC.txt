@@ -77658,8 +77658,8 @@
 𭢚	qjiv
 𢴿	qjjb
 撠	qjji
-搟	qjjj
 擀	qjjj
+搟	qjjj
 𢷦	qjjj
 𢺩	qjjj
 摲	qjjl
@@ -115014,7 +115014,7 @@
 𱡉	xqjhw
 𢶋	xqjig
 𱠲	xqjii
-擀	xqjjj
+搟	xqjjj
 𭢇	xqjjn
 𱠉	xqjln
 𢴍	xqjmc
