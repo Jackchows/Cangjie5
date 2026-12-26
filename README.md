@@ -1,5 +1,8 @@
 # Cangjie5
 
+永遠懷念倉頡輸入法發明人朱邦復先生（1937-2026）
+
+----
 [简化字版说明](https://github.com/Jackchows/Cangjie5/blob/master/README-hans.md)
 
 相關項目：[Arthurmcarthur/Cangjie3-Plus](https://github.com/Arthurmcarthur/Cangjie3-Plus)

@@ -1,5 +1,8 @@
 # Cangjie5
 
+永远怀念仓颉输入法发明人朱邦复先生（1937-2026）
+
+----
 [傳統漢字版說明](https://github.com/Jackchows/Cangjie5/blob/master/README.md)
 
 相关项目：[Arthurmcarthur/Cangjie3-Plus](https://github.com/Arthurmcarthur/Cangjie3-Plus)
